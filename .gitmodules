@@ -13,12 +13,6 @@
 [submodule "RiscOS/Apps/AppsMakefile"]
 	path = RiscOS/Apps/AppsMakefile
 	url = https://gitlab.riscosopen.org/RiscOS/Apps/AppsMakefile.git
-[submodule "RiscOS/BuildSys"]
-	path = RiscOS/BuildSys
-	url = https://gitlab.riscosopen.org/RiscOS/BuildSys.git
-[submodule "RiscOS/Env"]
-	path = RiscOS/Env
-	url = https://gitlab.riscosopen.org/RiscOS/Env.git
 [submodule "RiscOS/Export"]
 	path = RiscOS/Export
 	url = https://gitlab.riscosopen.org/RiscOS/Export.git
